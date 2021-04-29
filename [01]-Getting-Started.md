@@ -7,7 +7,7 @@ Import it as a library/dependency to your project.
 
 Create an Application class that imports and extends ShadowEngine.
 ```java
-import com.tireadev.shadowengine.ShadowEngine
+import com.tireadev.shadowengine.ShadowEngine;
 
 public class Application extends ShadowEngine {
 // ...
