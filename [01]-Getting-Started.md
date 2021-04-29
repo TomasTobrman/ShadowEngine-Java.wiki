@@ -13,7 +13,7 @@ public class Application extends ShadowEngine {
 // ...
 ```
 
-You have to implement and override some methods.
+You have to implement and override some methods. These are called automatically by the engine:
 ```java
 @Override
 public void onAwake() {}
@@ -35,6 +35,8 @@ public void onClose() {}
 // called on Application close or close()
 // usually used for cleanup and or saving
 ```
+
+You can also add your own methods, but custom ones will not be called automatically by the engine.
 
 You have to also make your own main method. The easiest is to put it into put it into your Application class, but you can put it anywhere.
 ```java
