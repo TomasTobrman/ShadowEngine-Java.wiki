@@ -25,9 +25,9 @@ If you provide a PNG with lower depth, you have to scale all the values in the c
 └─────────────────────┴──────────────────────┴──────────────┘
 ```
 
-# Getting an Image
-
 ---
+
+# Getting an Image
 
 ## loadImage
 ```java
