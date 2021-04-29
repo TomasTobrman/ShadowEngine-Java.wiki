@@ -20,9 +20,13 @@ If you provide a PNG with lower depth, you have to scale all the values in the c
 
 ## Structure
 ```
-┌─────────────────────┬──────────────────────┬──────────────┐
-│ width : int(4bytes) │ height : int(4bytes) │ data : bytes │
-└─────────────────────┴──────────────────────┴──────────────┘
+┌──────────────────────┐ ─┐
+│ width  : int(4bytes) │  │
+├──────────────────────┤  ├─ Header
+│ height : int(4bytes) │  │
+├──────────────────────┤ ─┘
+│ data   : byte[]      │ ─── Image Data
+└──────────────────────┘
 ```
 
 ---
