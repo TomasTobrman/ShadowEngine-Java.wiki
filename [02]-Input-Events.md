@@ -1,3 +1,25 @@
+## Shortcuts
+
+- [Keyboard]()
+  - [keyDown]()
+  - [keyUp]()
+  - [keyPressed]()
+  - [keyReleased]()
+- [Mouse]()
+  - [mouseDown]()
+  - [mouseUp]()
+  - [mousePressed]()
+  - [mouseReleased]()
+  - [getMouseX]()
+  - [getMouseY]()
+  - [getMousePos]()
+- [Scroll]()
+  - [getScrollX]()
+  - [getScrollY]()
+  - [getScroll]()
+
+---
+
 # Keyboard
 
 ## keyDown
