@@ -1,3 +1,6 @@
+## Shortcuts
+
+- [Coordinates system](#coordinates-system)
 - [draw](#draw)
 - [drawLine](#drawline)
 - [drawTriangle](#drawtriangle)
