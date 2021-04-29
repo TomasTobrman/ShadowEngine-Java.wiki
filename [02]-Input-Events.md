@@ -1,4 +1,4 @@
-## Shortcuts
+# Shortcuts
 
 - [Keyboard](#keyboard)
   - [keyDown](#keydown)
