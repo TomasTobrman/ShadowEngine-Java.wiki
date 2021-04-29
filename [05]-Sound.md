@@ -1,5 +1,6 @@
 # Shortcuts
 
+- [Structure](#structure)
 - [Getting a Sound](#getting-a-sound)
   - [loadSound](#loadsound)
 - [Playing a Sound](#playing-a-sound)
