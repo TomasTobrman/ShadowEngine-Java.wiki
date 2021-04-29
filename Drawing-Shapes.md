@@ -1,5 +1,3 @@
-# Drawing Shapes
-
 - [draw](#draw)
 - [drawLine](#drawline)
 - [drawTriangle](#drawtriangle)
@@ -116,4 +114,4 @@ Draws a filled circle.
 
 ---
 
-[top ^^](#drawingshapes)
+[top ^^](#drawing-shapes)
