@@ -1,0 +1,48 @@
+# Getting Started
+
+## Import
+Download a version of ShadowEngine from the [releases](https://github.com/TireaDev/ShadowEngine-Java/releases) page.
+
+Import it as a library/dependency to your project.
+
+Create an Application class that imports and extends ShadowEngine.
+```java
+import com.tireadev.shadowengine.ShadowEngine
+
+public class Application extends ShadowEngine {
+// ...
+```
+
+You have to implement and override some methods.
+```java
+@Override
+public void onAwake() {}
+// called at the end of construct()
+
+@Override
+public void onStart() {}
+// called on start()
+
+@Override
+public void onUpdate(float deltaTime) {}
+// called every frame
+
+@Override
+public void onClose() {}
+// called on Application close or close()
+```
+
+You have to also make your own main method. The easiest is to put it into put it into your Application class, but you can put it anywhere.
+```java
+public static void main(String[] args) {
+  Application app = new Application();
+  if (app.construct(int width, int height, String title, boolean vsync, boolean hideCursor)) {
+    app.start();
+  }
+}
+```
+`app.construct` creates the application and the window with width, height and title you provide.
+
+You can choose if you want to turn vsync on, and if mouse cursor should be hidden.
+
+`app.start` starts the application loop and opens the window.
