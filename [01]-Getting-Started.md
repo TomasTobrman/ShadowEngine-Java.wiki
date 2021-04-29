@@ -28,6 +28,7 @@ public void onStart() {}
 @Override
 public void onUpdate(float deltaTime) {}
 // called every frame
+// used for logic and rendering
 
 @Override
 public void onClose() {}
