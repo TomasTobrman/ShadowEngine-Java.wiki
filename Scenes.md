@@ -1,4 +1,4 @@
-# Getting Started
+# Creating a Scene
 
 Create new class with a descriptive name of your scene and extend the Scene class from the `com.tireadev.shadowengine` package. You can have how many classes extending the Scene class as you need.
 
