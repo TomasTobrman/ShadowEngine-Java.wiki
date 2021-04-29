@@ -1,11 +1,9 @@
-# Getting Started
-
-## Import
+# Get the Engine
 Download a version of ShadowEngine from the [releases](https://github.com/TireaDev/ShadowEngine-Java/releases) page.
 
 Import it as a library/dependency to your project.
 
-## Creating a project
+# Creating a project
 
 Create an Application class that imports and extends ShadowEngine.
 ```java
