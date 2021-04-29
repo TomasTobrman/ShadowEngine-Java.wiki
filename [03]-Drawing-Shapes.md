@@ -1,4 +1,4 @@
-## Shortcuts
+# Shortcuts
 
 - [Coordinates system](#coordinates-system)
 - [draw](#draw)
@@ -10,6 +10,7 @@
 - [drawCircle](#drawcircle)
 - [fillCircle](#fillcircle)
 
+---
 
 ## Coordinates system
 ```
