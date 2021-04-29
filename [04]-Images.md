@@ -14,7 +14,7 @@
 
 ---
 
-All images are saved into a byte[], and have to be PNG with 32bit depth.
+All images are saved into a byte array, and have to be PNG with 32bit depth.
 
 If you provide a PNG with lower depth, you have to scale all the values in the code. This way you could use a black&white image and manually color it in the code.
 
