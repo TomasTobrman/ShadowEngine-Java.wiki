@@ -1,5 +1,5 @@
 # Get the Engine
-Download a version of ShadowEngine from the [releases](https://github.com/TireaDev/ShadowEngine-Java/releases) page.
+Download a version of ShadowEngine from the [releases page](https://github.com/TireaDev/ShadowEngine-Java/releases).
 
 Import it as a library/dependency to your project.
 
