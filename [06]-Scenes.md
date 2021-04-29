@@ -57,3 +57,5 @@ public void onUpdate(float deltaTime) {
   // ...
 }
 ```
+
+You can also use scenes inside of scenes, i.e. `UIScene`, `EffectsScene`, `MapScene`, etc. combined into a `GameScene`.
