@@ -18,10 +18,12 @@ You have to implement and override some methods.
 @Override
 public void onAwake() {}
 // called at the end of construct()
+// usually used to load resources from the disk
 
 @Override
 public void onStart() {}
 // called on start()
+// usually used to instantiate your game states
 
 @Override
 public void onUpdate(float deltaTime) {}
@@ -30,6 +32,7 @@ public void onUpdate(float deltaTime) {}
 @Override
 public void onClose() {}
 // called on Application close or close()
+// usually used for cleanup and or saving
 ```
 
 You have to also make your own main method. The easiest is to put it into put it into your Application class, but you can put it anywhere.
