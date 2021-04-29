@@ -13,7 +13,7 @@ Drawing & Sound
 - [Images](Images)
 - [Sound](Sound)
 
-Objects
+Classes
 - [Scenes](Scenes)
 - [Vec2i](Vec2i) _WIP_
 - [Vec2f](Vec2f) _WIP_
