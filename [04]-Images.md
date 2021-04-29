@@ -8,6 +8,9 @@
   - [drawImage](#drawimage)
   - [drawText](#drawtext)
   - [drawTextBox](#drawtextbox)
+- [Util methods](#util-methods)
+  - [getImageWidth](#getimagewidth)
+  - [getImageHeight](#getimageheight)
 
 ---
 
@@ -103,3 +106,19 @@ scale = 2 // image would be drawn at a 2:1 pixel scale ratio
 drawTextBox(String text, int x, int y, int w, byte[][] font, int offset, int scale, boolean toUpperCase) : void
 ```
 WIP
+
+---
+
+# Util methods
+
+## getImageWidth
+```java
+getImageWidth(byte[] image) : int
+```
+Returns the width of the passed in image.
+
+## getImageHeight
+```java
+getImageHeight(byte[] image) : int
+```
+Returns the height of the passed in image.
