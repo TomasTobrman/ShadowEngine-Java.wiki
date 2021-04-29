@@ -4,7 +4,9 @@ Guide
 - [Getting Started](Getting-Started)
 
 Events
-- [Input](Input-Events)
+- [Keyboard](Input-Events#keyboard)
+- [Mouse](Input-Events#mouse)
+- [Scroll](Input-Events#scroll)
 
 Drawing & Sound
 - [Shapes](Shapes)
