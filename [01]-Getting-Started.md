@@ -5,7 +5,7 @@ Import it as a library/dependency to your project.
 
 # Creating a project
 
-Create an Application class that imports and extends ShadowEngine.
+Create an Application class that imports and extends ShadowEngine. You can have only one class that extends the main ShadowEngine class.
 ```java
 import com.tireadev.shadowengine.ShadowEngine;
 
