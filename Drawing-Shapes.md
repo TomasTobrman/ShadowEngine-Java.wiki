@@ -113,5 +113,3 @@ fillCircle(Vec2i pos, int r, final byte[] color)
 Draws a filled circle.
 
 ---
-
-[top ^^](#drawing-shapes)
