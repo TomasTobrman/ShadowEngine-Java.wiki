@@ -1,4 +1,4 @@
-# Drawing
+# Drawing Shapes
 
 - [draw](#draw)
 - [drawLine](#drawline)
@@ -116,4 +116,4 @@ Draws a filled circle.
 
 ---
 
-[top ^^](#drawing)
+[top ^^](#drawingshapes)
