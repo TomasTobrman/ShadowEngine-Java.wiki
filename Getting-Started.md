@@ -38,7 +38,7 @@ public void onClose() {}
 
 You can also add your own methods, but custom ones will not be called automatically by the engine.
 
-You have to also make your own main method. The easiest is to put it into put it into your Application class, but you can put it anywhere.
+You have to also make your own main method. The easiest is to put it into your Application class, but you can put it anywhere.
 ```java
 public static void main(String[] args) {
   Application app = new Application();
