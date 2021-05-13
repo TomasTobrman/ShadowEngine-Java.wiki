@@ -52,3 +52,5 @@ public static void main(String[] args) {
 You can choose if you want to turn vsync on, and if mouse cursor should be hidden.
 
 `app.start` starts the application loop and opens the window.
+
+If you want to run your application on MACOS, you have to add `-XstartOnFirstThread` as a JVM option.
